@@ -28,7 +28,7 @@ inputs.
 <P/>
 Since variable argument length operations are not yet supported by &GAP; 4, we
 introduced our own dispatcher facility to enable the former possibility of
-passing patrition arguments as sequences of integers
+passing partition arguments as sequences of integers
 (see <Ref Sect="partitions"/>).<P/>
 
 <ManSection>
@@ -45,7 +45,7 @@ dependencies.<P/>
 functions <Ref Oper="Specht"/> and <Ref Oper="Schur"/>. Concretely,
 <Ref Oper="Specht"/> returns an <Ref Filt="IsHecke"/> object (automatically also
 an <Ref Filt="IsAlgebraObj"/> object). For design reasons <Ref Filt="IsSchur"/>
-is a subfilter of <Ref Filt="IsHecke"/>. This allows to use the same functions
+is a subfilter of <Ref Filt="IsHecke"/>. This allows one to use the same functions
 for Schur-algebras as for Hecke-algebras with minor restrictions.<P/>
 </Description>
 <Filt Name="IsAlgebraObjModule"/>
@@ -77,7 +77,7 @@ comfortable. The filter <Ref Filt="IsFockModule"/> is superfilter of
 and <Ref Filt="IsFockSchurModule"/>. Analogously, <Ref Filt="IsSchurModule"/> is
 superfilter of <Ref Filt="IsSchurWeyl"/>, <Ref Filt="IsSchurPIM"/>,
 <Ref Filt="IsSchurSimple"/> and <Ref Filt="IsFockSchurModule"/> which itself is
-superfilter of <Ref Filt="IsFockSchurWeyl"/>, <Ref Filt="IsFockSchurPIM"/>,
+a superfilter of <Ref Filt="IsFockSchurWeyl"/>, <Ref Filt="IsFockSchurPIM"/>,
 <Ref Filt="IsFockSchurSimple"/>. Further, there are subfilter relations between
 <Ref Filt="IsFockSpecht"/> and <Ref Filt="IsHeckeSpecht"/> etc.,
 <Ref Filt="IsFockSchurWeyl"/> and <Ref Filt="IsFockSpecht"/> etc.,
@@ -135,8 +135,8 @@ also describe how to consider Hecke algebras defined over fields of
 positive characteristic.<P/>
 
 <Ref Oper="Specht"/> returns an object which contains information about the
-the family of Hecke algebras determined by <M>R</M> and <M>q</M>.
-This object needs to be passed to the most of the &Specht; functions as an
+family of Hecke algebras determined by <M>R</M> and <M>q</M>.
+This object needs to be passed to most of the &Specht; functions as an
 argument.<P/>
 
 <Example><![CDATA[
@@ -158,7 +158,7 @@ package &specht; (see <Ref Func="LoadPackage" BookName="Reference"/>).
 <ManSection>
 <Heading>Simple information access</Heading>
 <Description>
-We allow to read/store some information from/in the algebra object returned
+We allow one to read/store some information from/in the algebra object returned
 by <Ref Oper="Specht"/> using the following functions.<P/>
 </Description>
 <Meth Name="OrderOfQ" Arg="H"/>
@@ -168,7 +168,7 @@ by <Ref Oper="Specht"/> using the following functions.<P/>
 <Meth Name="SetOrdering" Arg="H, Ordering"/>
 <Description>
 Provides writing access to <M>Ordering</M> that is stored in <M>H</M>.
-The ordering influences the way how decomposition matrices are printed.<P/>
+The ordering influences the way decomposition matrices are printed.<P/>
 </Description>
 <Var Name="SpechtDirectory"/>
 <Description>
@@ -755,7 +755,7 @@ of the generators <M>E_i</M> and <M>F_i</M> of <M>U_q(
 modules, principal indecomposable modules, and simple modules (more
 accurately, their image in the Grothendieck ring).</Returns>
 <Description>
-There is an natural embedding of <M>H(S_n)</M> in <M>H(S_{n+1})</M>
+There is a natural embedding of <M>H(S_n)</M> in <M>H(S_{n+1})</M>
 which in the usual way lets us define an <E>induced</E>
 <M>H(S_{n+1})</M>-module for every <M>H(S_n)</M>-module.<P/>
 
@@ -909,7 +909,7 @@ There is also a function <Ref Oper="SRestrictedModule"/> which provides a
 faster way of <M>r</M>-restricting <M>s</M> times (and restricting
 <M>s</M> times).<P/>
 
-When more than one residue if given to <Ref Oper="RRestrictedModule"/> it
+When more than one residue is given to <Ref Oper="RRestrictedModule"/> it
 returns <C>RRestrictedModule(</C><M>x,r_1,r_2,\ldots,r_k</M><C>)</C>=
   <C>RRestrictedModule(
     RRestrictedModule(</C><M>x,r_1</M><C>)</C><M>,r_2,\ldots,r_k</M><C>)</C>
@@ -1124,7 +1124,7 @@ Therefore, <M>x-P(6,3,1)</M> is projective. After subtracting <M>P(6,3,1)</M>
 from <M>x</M> we again use <Ref Oper="IsNewIndecomposable"/> to see if
 <M>x</M> is now indecomposable. We can tell <Ref Oper="IsNewIndecomposable"/>
 that all of the multiplicities up to and including <M>S(6,3,1)</M> have
-already been checked by giving it the addition argument <M>\mu=[6,3,1]</M>.
+already been checked by giving it the additional argument <M>\mu=[6,3,1]</M>.
 
 <Log><![CDATA[
 gap> x:=x-MakePIM(d,6,3,1);; IsNewIndecomposable(d,x,6,3,1);
@@ -1270,7 +1270,7 @@ string <M>HeckeRing</M>, or to supply the function with a <M>filename</M>
 before it will save your matrix. <Ref Oper="SaveDecompositionMatrix"/> will
 also save adjustment matrices and the various other matrices that appear in
 &Specht; (they can be read back in using <Ref Oper="DecompositionMatrix"/>).
-Each matrix has a default filename which you can over ride by supplying a
+Each matrix has a default filename which you can override by supplying a
 <M>filename</M>. Using non-standard file names will stop &Specht; from
 automatically accessing these matrices in future.
 
@@ -1339,7 +1339,7 @@ The following projectives are missing from <d>:
 [ 6, 5, 4 ]  [ 6, 5, 3, 1 ]  [ 6, 4, 3, 2 ]
 ]]></Example>
 
-Actually, you are much better starting with the decomposition matrix of
+Actually, you are much better off starting with the decomposition matrix of
 <M>S_{14}</M> and then applying <Ref Oper="InducedDecompositionMatrix"/>
 to this matrix.
 
@@ -1451,7 +1451,7 @@ See also <Ref Oper="DecompositionMatrix"/> and
 of Hecke algebras; <Ref Oper="SimpleDimension"/> and
 <Ref Oper="SpechtDimension"/>. As yet, &Specht; does not know how to
 calculate the dimensions of modules for <M>q</M>-Schur algebras (these
-depend up on <M>q</M>).
+depend upon <M>q</M>).
 <!--######################################################################-->
 <ManSection>
 <Meth Name="SimpleDimension" Arg="d"/>
@@ -1538,7 +1538,7 @@ summand of <M>x</M> if and only if <C>InnerProduct(Schaper(
 that we don't need to know the indecomposable <M>P(\mu)</M> in order to
 perform this calculation).<P/>
 
-The <M>q</M>-Schaper theorem can also be used to check for irreduciblity; in
+The <M>q</M>-Schaper theorem can also be used to check for irreducibility; in
 fact, this is the basis for the criterion employed by
 <Ref Oper="IsSimpleModule"/>.
 
@@ -2136,7 +2136,7 @@ This function requires the package &specht;
 <Returns><K>true</K> if <M>\mu</M> is <M>e</M>-regular and <K>false</K>
 otherwise.</Returns>
 <Description>
-This functions requires the package &specht;
+This function requires the package &specht;
 (see <Ref Func="LoadPackage" BookName="Reference"/>).
 </Description>
 </ManSection>
@@ -2204,7 +2204,7 @@ This function requires the package &specht;
 and <K>false</K> otherwise.</Returns>
 <Description>
 The dominance ordering is an important partial order in the representation
-theory of Hecke algebra because <M>d_{\mu<Alt Not="LaTeX">,</Alt>\nu}=0</M> unless <M>\nu</M>
+theory of Hecke algebras because <M>d_{\mu<Alt Not="LaTeX">,</Alt>\nu}=0</M> unless <M>\nu</M>
 dominates <M>\mu</M>.
 <Example><![CDATA[
 gap> Dominates([5,4],[4,4,1]);
@@ -2346,7 +2346,7 @@ matrix <M>d</M>; in this case it returns the unitriangular submatrix of
 <M>d</M> whose rows and columns are indexed by the <M>e</M>-regular
 partitions.<P/>
 
-These function requires the package &specht;
+These functions require the package &specht;
 (see <Ref Func="LoadPackage" BookName="Reference"/>).
 
 </Description>
@@ -2479,7 +2479,7 @@ See also <Ref Oper="SemiStandardTableaux"/>. This function requires the package
 <!--######################################################################-->
 <ManSection>
 <Meth Name="ConjugateTableau" Arg="tab"/>
-<Returns>tableau obtained from <M>tab</M> by interchangings its rows and
+<Returns>tableau obtained from <M>tab</M> by interchanging its rows and
 columns</Returns>
 <Description>
 <Example><![CDATA[
