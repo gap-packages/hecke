@@ -87,7 +87,7 @@ Given a non-negative integer <M>i</M>, let <M>[i]_q=1+q+\ldots+q^{i-1}</M>.
 Define <M>e</M> to be the smallest non-negative integer such that
 <M>[e]_q=0</M>; if no such integer exists, we set <M>e</M> equal to <M>0</M>.
 Many of the functions in this package depend upon e; the integer <M>e</M> is
-the Hecke algebras analogue of the characteristic of the field in the modular
+the Hecke algebra's analogue of the characteristic of the field in the modular
 representation theory of finite groups.<P/>
 
 A partition <M>\mu=(\mu_1,\mu_2,\ldots)</M> is <E><M>e</M>-singular</E> if
@@ -122,7 +122,7 @@ computations in &Specht;.
 <Section Label="examples">
 <Heading>Two small examples</Heading>
 Because of the algorithm of <Cite Key="LLT"/>, in principle, all of
-decomposition matrices for all Hecke algebras defined over fields of
+the decomposition matrices for all Hecke algebras defined over fields of
 characteristic zero are known and available using &Specht;. The algorithm is
 recursive; however, it is quite quick and, as with a car, you need never look
 at the engine:
@@ -212,7 +212,7 @@ mathematics behind &Specht;.<P/>
 Also I thank Andrew Mathas for allowing me to use his &GAP; 3-code of the
 &OldSpecht; package.<P/>
 
-The lastest version of &Specht; can be obtained from<P/>
+The latest version of &Specht; can be obtained from<P/>
 <URL>https://home.in.tum.de/~traytel/hecke/</URL>.<P/>
 
 Dmitriy Traytel<P/>
@@ -229,7 +229,7 @@ hearing any suggestions, comments, or improvements. In addition, if
 &OldSpecht; does play a significant role in your research, please send me a
 copy of the paper(s) and please cite &OldSpecht; in your references.<P/>
 
-The lastest version of &OldSpecht; can be obtained from<P/>
+The latest version of &OldSpecht; can be obtained from<P/>
 <URL>http://maths.usyd.edu.au:8000/u/mathas/specht</URL>.<P/>
 
 Andrew Mathas<P/>
